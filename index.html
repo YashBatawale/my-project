@@ -1,11 +1,712 @@
+
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>My first project</title>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git and GitHub Assignment</title>
     <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    <h1>Hello welcome to Git Hub</h1>
-    <p>First Git project</p>
-  </body>
+</head>
+<body>
+
+    <!-- Navbar Section -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Git<span>Hub</span> Guide</a>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#workflow">Workflow</a>
+                <a href="#commands">Commands</a>
+                <a href="#implementation">Implementation</a>
+                <a href="#viva">Viva</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">CLOUD COMPUTING / DEVOPS · ASSIGNMENT 01</p>
+
+            <h1>
+                Develop Version Control
+                Using <span>Git and GitHub</span>
+            </h1>
+
+            <p class="hero-description">
+                Understand version control, manage project history,
+                connect a local repository to GitHub, and practise
+                branching and merging.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#about" class="button">Explore Assignment</a>
+                <a href="#commands" class="text-link">View Git Commands →</a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="terminal-top">
+                <i></i><i></i><i></i>
+                <span>git-terminal</span>
+            </div>
+
+            <pre><code>$ git init
+
+Initialized empty Git repository
+
+$ git add .
+
+$ git commit -m "Initial commit"
+
+$ git push -u origin main</code></pre>
+
+            <p class="terminal-note">A simple Git workflow</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="section-heading">
+            <p class="eyebrow">01 · INTRODUCTION</p>
+            <h2>About the Assignment</h2>
+            <p>
+                Learn how Git and GitHub help developers track,
+                manage and share project changes.
+            </p>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <span class="card-number">01</span>
+                <h3>Aim</h3>
+                <p>
+                    To develop and understand a Version Control System
+                    using Git and GitHub by performing basic Git
+                    commands and implementing branching and merging
+                    operations.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <span class="card-number">02</span>
+                <h3>Objectives</h3>
+                <ul>
+                    <li>Understand Version Control System.</li>
+                    <li>Install and configure Git.</li>
+                    <li>Create a local Git repository.</li>
+                    <li>Connect local repository with GitHub.</li>
+                    <li>Understand branching and merging.</li>
+                    <li>Track project changes efficiently.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Theory Section -->
+    <section class="section dark-section">
+        <div class="section-heading">
+            <p class="eyebrow">02 · THEORY</p>
+            <h2>Understand the Core Concepts</h2>
+            <p>Three important concepts behind this assignment.</p>
+        </div>
+
+        <div class="concept-grid">
+            <div class="concept-card">
+                <div class="concept-icon">VCS</div>
+                <h3>Version Control System</h3>
+                <p>
+                    A software tool that records changes made to files
+                    over time. It helps developers track modifications,
+                    restore earlier versions and maintain project history.
+                </p>
+            </div>
+
+            <div class="concept-card">
+                <div class="concept-icon">GIT</div>
+                <h3>Git</h3>
+                <p>
+                    A free, open-source and distributed version control
+                    system used to track changes in source code.
+                </p>
+            </div>
+
+            <div class="concept-card">
+                <div class="concept-icon">GH</div>
+                <h3>GitHub</h3>
+                <p>
+                    An online platform used to host Git repositories.
+                    It helps developers store code remotely and
+                    collaborate with team members.
+                </p>
+            </div>
+        </div>
+
+        <div class="comparison">
+            <div>
+                <p class="eyebrow">QUICK COMPARISON</p>
+                <h3>Git vs GitHub</h3>
+            </div>
+
+            <div class="comparison-item">
+                <strong>Git</strong>
+                <span>Version control tool used to track code changes.</span>
+            </div>
+
+            <div class="comparison-item">
+                <strong>GitHub</strong>
+                <span>Online hosting and collaboration platform.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section class="section" id="workflow">
+        <div class="section-heading">
+            <p class="eyebrow">03 · BASIC GIT WORKFLOW</p>
+            <h2>How Git Works</h2>
+            <p>
+                Changes move through three main areas before
+                they are uploaded to GitHub.
+            </p>
+        </div>
+
+        <div class="workflow">
+            <div class="workflow-step">
+                <span class="step-count">01</span>
+                <h3>Working Directory</h3>
+                <p>Files are created, edited or deleted here.</p>
+            </div>
+
+            <div class="workflow-arrow">→</div>
+
+            <div class="workflow-step">
+                <span class="step-count">02</span>
+                <h3>Staging Area</h3>
+                <p>Select changes for the next commit.</p>
+            </div>
+
+            <div class="workflow-arrow">→</div>
+
+            <div class="workflow-step">
+                <span class="step-count">03</span>
+                <h3>Local Repository</h3>
+                <p>Save changes as a commit.</p>
+            </div>
+        </div>
+
+        <div class="remote-note">
+            <strong>Remote Repository — GitHub</strong>
+            <p>
+                Use git push to upload changes and git pull or
+                git fetch to get remote changes.
+            </p>
+        </div>
+    </section>
+
+    <!-- Git Commands Section -->
+    <section class="section commands-section" id="commands">
+        <div class="section-heading">
+            <p class="eyebrow">04 · COMMAND REFERENCE</p>
+            <h2>Important Git Commands</h2>
+            <p>Common commands used to manage a Git repository.</p>
+        </div>
+
+        <div class="command-list">
+            <div class="command-row">
+                <code>git --version</code>
+                <span>Checks installed Git version.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git config --global user.name "Your Name"</code>
+                <span>Sets user name for commits.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git config --global user.email "you@example.com"</code>
+                <span>Sets email address for commits.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git init</code>
+                <span>Initializes a new repository.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git status</code>
+                <span>Displays file status.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git add filename</code>
+                <span>Adds a file to staging area.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git add .</code>
+                <span>Adds all current changes.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git commit -m "message"</code>
+                <span>Saves staged changes.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git log</code>
+                <span>Displays commit history.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git branch</code>
+                <span>Lists local branches.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git switch -c branch-name</code>
+                <span>Creates a new branch.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git merge branch-name</code>
+                <span>Merges branches.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git remote add origin URL</code>
+                <span>Connects remote repository.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git push -u origin main</code>
+                <span>Uploads main branch to GitHub.</span>
+            </div>
+
+            <div class="command-row">
+                <code>git pull origin main</code>
+                <span>Fetches and integrates remote changes.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branching Section -->
+    <section class="section dark-section">
+        <div class="section-heading">
+            <p class="eyebrow">05 · BRANCHING AND MERGING</p>
+            <h2>Work on Features Separately</h2>
+            <p>
+                A branch is an independent line of development.
+                Merging combines changes from one branch into another.
+            </p>
+        </div>
+
+        <div class="branch-layout">
+            <div class="branch-visual">
+                <div class="branch-line">
+                    <span class="branch-label">main</span>
+                    <i></i>
+                    <b>Commit A</b>
+                    <i></i>
+                    <b>Commit B</b>
+                    <i></i>
+                    <b>Merged result</b>
+                </div>
+
+                <div class="branch-line feature-line">
+                    <span class="branch-label">feature</span>
+                    <i></i>
+                    <b>Feature 1</b>
+                    <i></i>
+                    <b>Feature 2</b>
+                </div>
+
+                <div class="merge-caption">
+                    Feature branch changes are merged into main.
+                </div>
+            </div>
+
+            <div class="branch-info">
+                <h3>Why use branches?</h3>
+                <p>
+                    Work on a new feature or bug fix without directly
+                    changing the main branch. After testing, merge
+                    the completed changes.
+                </p>
+
+                <h3>Merge Conflict</h3>
+                <p>
+                    A merge conflict occurs when Git cannot automatically
+                    combine changes. Resolve the conflict, stage the
+                    corrected file and complete the merge.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requirements Section -->
+    <section class="section">
+        <div class="section-heading">
+            <p class="eyebrow">06 · REQUIREMENTS</p>
+            <h2>Software Requirements</h2>
+        </div>
+
+        <div class="requirements">
+            <div>
+                <b>Operating System</b>
+                <span>Windows / Linux / macOS</span>
+            </div>
+
+            <div>
+                <b>Version Control</b>
+                <span>Git installed</span>
+            </div>
+
+            <div>
+                <b>Online Account</b>
+                <span>GitHub account and internet</span>
+            </div>
+
+            <div>
+                <b>Code Editor</b>
+                <span>Visual Studio Code or any text editor</span>
+            </div>
+
+            <div>
+                <b>Web Browser</b>
+                <span>To access GitHub</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Implementation Section -->
+    <section class="section implementation-section" id="implementation">
+        <div class="section-heading">
+            <p class="eyebrow">07 · PROCEDURE AND IMPLEMENTATION</p>
+            <h2>Step-by-Step Implementation</h2>
+            <p>
+                Follow these steps to create a local repository,
+                connect GitHub and practise branching and merging.
+            </p>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <span class="timeline-number">01</span>
+                <div>
+                    <h3>Install and Verify Git</h3>
+                    <p>
+                        Download Git from
+                        <a href="https://git-scm.com/downloads">Official Git Website</a>.
+                        Open Git Bash or Command Prompt.
+                    </p>
+                    <pre><code>git --version</code></pre>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-number">02</span>
+                <div>
+                    <h3>Configure Git</h3>
+                    <p>Set your name and email address.</p>
+                    <pre><code>git config --global user.name "Student Name"
+git config --global user.email "student@example.com"
+git config --list</code></pre>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-number">03</span>
+                <div>
+                    <h3>Create a Project and Initialize Repository</h3>
+                    <p>Create a folder named GitAssignment.</p>
+                    <pre><code>mkdir GitAssignment
+cd GitAssignment
+git init</code></pre>
+                    <p>
+                        This creates a hidden .git directory
+                        containing repository information.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-number">04</span>
+                <div>
+                    <h3>Create a File and Check Status</h3>
+                    <p>Create README.md and add a description.</p>
+                    <pre><code>echo "# My Git Assignment" > README.md
+git status</code></pre>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-number">05</span>
+                <div>
+                    <h3>Add and Commit Changes</h3>
+                    <p>Add the file to staging area and commit it.</p>
+                    <pre><code>git add README.md
+git status
+git commit -m "Initial commit"</code></pre>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-number">06</span>
+                <div>
+                    <h3>Make Another Change and View History</h3>
+                    <p>Edit README.md and save the changes.</p>
+                    <pre><code>git add .
+git commit -m "Update README file"
+git log --oneline</code></pre>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-number">07</span>
+                <div>
+                    <h3>Create a GitHub Remote Repository</h3>
+                    <p>
+                        Sign in to GitHub, create a repository named
+                        GitAssignment and copy its HTTPS URL.
+                    </p>
+                    <pre><code>git remote add origin https://github.com/USERNAME/GitAssignment.git
+git remote -v
+git branch -M main
+git push -u origin main</code></pre>
+                    <p>Replace the sample URL with your own repository URL.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-number">08</span>
+                <div>
+                    <h3>Perform Branching</h3>
+                    <p>Create a separate branch named feature.</p>
+                    <pre><code>git switch -c feature
+echo "This is my new feature." > feature.txt
+git add feature.txt
+git commit -m "Add feature file"
+git branch</code></pre>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-number">09</span>
+                <div>
+                    <h3>Merge the Feature Branch</h3>
+                    <p>Switch back to main and merge feature.</p>
+                    <pre><code>git switch main
+git merge feature
+git log --oneline --graph --all</code></pre>
+                    <p>Optionally upload both branches to GitHub.</p>
+                    <pre><code>git push origin main
+git push -u origin feature</code></pre>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-number">10</span>
+                <div>
+                    <h3>Pull Changes from GitHub</h3>
+                    <p>Ensure you are on main branch.</p>
+                    <pre><code>git pull origin main</code></pre>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Expected Output Section -->
+    <section class="section">
+        <div class="section-heading">
+            <p class="eyebrow">08 · EXPECTED OUTPUT</p>
+            <h2>What You Should Achieve</h2>
+        </div>
+
+        <div class="output-grid">
+            <p>Git version displayed successfully.</p>
+            <p>Git user name and email configured.</p>
+            <p>Local Git repository initialized.</p>
+            <p>README.md added and committed.</p>
+            <p>Commit history displayed using git log.</p>
+            <p>GitHub repository connected and files pushed.</p>
+            <p>Feature branch created and changes committed.</p>
+            <p>Feature branch merged into main successfully.</p>
+        </div>
+    </section>
+
+    <!-- Viva Section -->
+    <section class="section dark-section" id="viva">
+        <div class="section-heading">
+            <p class="eyebrow">09 · VIVA PREPARATION</p>
+            <h2>Viva Questions and Answers</h2>
+            <p>Revise these important questions before your practical exam.</p>
+        </div>
+
+        <div class="viva-list">
+
+            <details>
+                <summary>1. What is a Version Control System?</summary>
+                <p>
+                    A VCS records changes in files over time and helps
+                    users track, compare and restore earlier versions.
+                </p>
+            </details>
+
+            <details>
+                <summary>2. What is Git?</summary>
+                <p>
+                    Git is a distributed version control system
+                    used to track changes in project files.
+                </p>
+            </details>
+
+            <details>
+                <summary>3. What is GitHub?</summary>
+                <p>
+                    GitHub is an online platform for hosting Git
+                    repositories and collaborating on projects.
+                </p>
+            </details>
+
+            <details>
+                <summary>4. Difference between Git and GitHub?</summary>
+                <p>
+                    Git is a version control tool, whereas GitHub
+                    is a web-based hosting and collaboration platform.
+                </p>
+            </details>
+
+            <details>
+                <summary>5. What is a repository?</summary>
+                <p>
+                    A repository is a storage location containing
+                    project files and their version history.
+                </p>
+            </details>
+
+            <details>
+                <summary>6. What does git init do?</summary>
+                <p>
+                    It initializes a new Git repository in the current folder.
+                </p>
+            </details>
+
+            <details>
+                <summary>7. What is the use of git status?</summary>
+                <p>
+                    It shows the state of the working directory
+                    and staging area.
+                </p>
+            </details>
+
+            <details>
+                <summary>8. What is the purpose of git add?</summary>
+                <p>
+                    It stages selected changes for the next commit.
+                </p>
+            </details>
+
+            <details>
+                <summary>9. What is a commit?</summary>
+                <p>
+                    A commit is a saved snapshot of staged changes
+                    in the repository history.
+                </p>
+            </details>
+
+            <details>
+                <summary>10. What is branching?</summary>
+                <p>
+                    Branching creates an independent line of
+                    development in a repository.
+                </p>
+            </details>
+
+            <details>
+                <summary>11. Why do we use merging?</summary>
+                <p>
+                    Merging combines changes from one branch
+                    into another branch.
+                </p>
+            </details>
+
+            <details>
+                <summary>12. What is git push?</summary>
+                <p>It uploads local commits to a remote repository.</p>
+            </details>
+
+            <details>
+                <summary>13. What is git pull?</summary>
+                <p>
+                    It fetches remote changes and integrates them
+                    into the current branch.
+                </p>
+            </details>
+
+            <details>
+                <summary>14. What is a merge conflict?</summary>
+                <p>
+                    It occurs when Git cannot automatically combine
+                    overlapping changes.
+                </p>
+            </details>
+
+            <details>
+                <summary>15. What is the use of git log?</summary>
+                <p>It displays the commit history of the repository.</p>
+            </details>
+
+        </div>
+    </section>
+
+    <!-- Result Section -->
+    <section class="section result-section">
+        <p class="eyebrow">10 · RESULT</p>
+        <h2>Assignment Result</h2>
+        <p>
+            Thus, Version Control using Git and GitHub was successfully
+            studied and implemented. Basic Git commands were executed
+            to initialize a repository, track files, stage and commit
+            changes, and view commit history. A remote GitHub repository
+            was connected, and branching and merging operations were
+            performed successfully.
+        </p>
+    </section>
+
+    <!-- References Section -->
+    <section class="section references-section">
+        <div class="section-heading">
+            <p class="eyebrow">11 · REFERENCES</p>
+            <h2>Learn More</h2>
+        </div>
+
+        <div class="reference-links">
+            <a href="https://git-scm.com/doc" target="_blank">
+                Git Official Documentation ↗
+            </a>
+
+            <a href="https://docs.github.com/" target="_blank">
+                GitHub Docs ↗
+            </a>
+
+            <a href="https://skills.github.com/" target="_blank">
+                GitHub Skills ↗
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <a href="#home" class="logo">Git<span>Hub</span> Guide</a>
+
+        <p>Cloud Computing / DevOps · Assignment No. 1</p>
+
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+</body>
 </html>
