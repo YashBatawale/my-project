@@ -1,2 +1,7 @@
-p{ color:red }
-p{color:  }
+p{
+  color:red
+}
+
+body{
+  background-color:green
+}
